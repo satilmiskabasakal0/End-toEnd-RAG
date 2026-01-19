@@ -1,0 +1,13 @@
+[project]
+name = "end-to-end-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb>=1.4.1",
+    "google-genai>=1.59.0",
+    "pypdf>=6.6.0",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.53.0",
+]
